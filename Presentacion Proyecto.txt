@@ -1,0 +1,21 @@
+proyecto "Reto Redes"
+
+el proyecto constara en la creación de un sitio web para una empresa de telecomunicaciones con sede en Quetzaltenango
+que necesita un sitio web para mantener control de sus clientes, promosionar sus servicios como también gestionar proyectos únicamente, 
+
+
+objetivos del proyecto
+Diseñar una plataforma web con interfaz moderna y fácil de usar.
+Implementar un módulo de gestión de clientes (registro, actualización, historial).
+Crear un apartado de promoción de servicios, con descripciones, precios y planes disponibles.
+Desarrollar un módulo de gestión de proyectos, para dar seguimiento al avance de los mismos.
+Implementar un panel administrativo con roles y permisos para el personal autorizado.
+
+Tecnologías a Utilizar
+
+Framework backend: Django
+Base de datos: MySQL Xammp
+Frontend: HTML, CSS Bootstrap
+Control de versiones: Git y GitHub
+
+ 
